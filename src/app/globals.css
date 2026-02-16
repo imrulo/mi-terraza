@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-script: var(--font-dancing-script), cursive;
+  --font-serif: var(--font-playfair), Georgia, 'Times New Roman', serif;
+  
+  /* Palette: Vibrant Tropical Night / "Cuba Viva" */
+  /* Main Colors */
+  --color-cuba-night: #0F172A;       /* Deep navy/black base */
+  --color-cuba-gold: #FFD700;        /* Brighter Gold for better contrast */
+  --color-cuba-red: #DC2626;         /* Passion red */
+  --color-cuba-green: #059669;       /* Jungle green */
+  --color-cuba-teal: #115E59;        /* Caribbean deep water */
+  --color-cuba-warm: #451a03;        /* Darker Brown for better contrast */
+  --color-cuba-light: #F9FAFB;       /* Pure white-ish for max contrast */
+  
+  /* Compatibility / Havana Palette Mappings */
+  --color-havana-cream: #F9FAFB;     /* Mapped to light for contrast */
+  --color-havana-sand: #E5E7EB;      /* Light Gray for secondary text */
+  --color-havana-red: #DC2626;       /* Mapped to cuba-red */
+  --color-havana-green: #059669;     /* Mapped to cuba-green */
+  --color-havana-blue: #1e3a8a;      /* Dark Blue for Music section bg */
+  --color-havana-gold: #FFD700;      /* Mapped to bright gold */
+  --color-havana-brown: #451a03;     /* Mapped to dark brown */
+  --color-havana-dark: #0F172A;      /* Mapped to night */
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-700, currentColor);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cuba-night);
+  color: var(--color-cuba-light);
+  /* Subtle grain texture for organic feel */
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
